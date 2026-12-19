@@ -44,47 +44,55 @@ Nếu cổ phiếu ưu đãi là loại không tích lũy và không tham dự. 
 
 ### Ý 1.1 Số cổ phiếu thường đang lưu hành
 
-Theo lời cô dặn, bỏ qua dữ kiện phát hành thêm 130.000 cổ phiếu.
+Theo ảnh đáp án chuẩn do bạn xác nhận, số cổ phiếu thường dùng tính giá trị sổ sách là **1.320.000 cổ phiếu**. Bỏ qua dữ kiện phát hành thêm 130.000 cổ phiếu trong bộ đề này.
 
-Số cổ phiếu thường dùng tính giá trị sổ sách là **1.320.000 cổ phiếu**.
+### Ý 1.2 Ưu đãi tích lũy và không tham dự
 
-Không dùng 1.500.000 vì đó là số được phép phát hành.
+Vốn cổ phiếu ưu đãi = 10.000 × 30.000 = **300.000.000 đồng**.
 
-### Ý 1.2 Giá trị sổ sách khi ưu đãi tích lũy và không tham dự
+Cổ tức ưu đãi một năm = 10.000 × 30.000 × 9% = **27.000.000 đồng**.
 
-Tổng nợ phải trả = 3.180.000.000 + 2.500.000.000 = **5.680.000.000 đồng**.
+Ảnh đáp án tính **4 năm**, gồm ba năm còn thiếu và năm hiện tại.
 
-Vốn chủ sở hữu = 28.980.000.000 − 5.680.000.000 = **23.300.000.000 đồng**.
+Cổ tức ưu đãi cần dành lại = 27.000.000 × 4 = **108.000.000 đồng**.
 
-Vốn cổ phiếu ưu đãi = 30.000 × 10.000 = **300.000.000 đồng**.
+Tổng quyền lợi dành cho cổ đông ưu đãi = 300.000.000 + 108.000.000 = **408.000.000 đồng**.
 
-Cổ tức ưu đãi một năm = 300.000.000 × 9% = **27.000.000 đồng**.
-
-Theo lời cô dặn được bạn xác nhận, **bỏ qua nợ cổ tức ba năm trước**. Chỉ tính cổ tức ưu đãi năm N là **27.000.000 đồng**, giả định khoản này chưa nằm trong tổng nợ đã cho. Không nhân cổ tức một năm với 4.
-
-Phần quyền lợi ưu đãi = 300.000.000 + 27.000.000 = **327.000.000 đồng**.
+Nợ ngắn hạn dùng trong ý này: **3.180.000.000 đồng**. Nợ dài hạn: **2.500.000.000 đồng**.
 
 ```math
-\text{Giá trị sổ sách một cổ phiếu thường}=\frac{23.300.000.000-300.000.000-27.000.000}{1.320.000}
+\text{Giá trị sổ sách một cổ phiếu thường}=\frac{28.980.000.000-3.180.000.000-2.500.000.000-408.000.000}{1.320.000}
 ```
 
-**Kết quả: 17.403,79 đồng/cổ phiếu.**
+**Kết quả: 17.342,42 đồng/cổ phiếu.**
 
-Ảnh lời giải trước đó có cộng dồn bốn năm; trang này áp dụng lời dặn mới nhất do bạn xác nhận là bỏ qua nợ cổ tức cũ.
+Làm tròn đến đồng: **khoảng 17.342 đồng/cổ phiếu**, khớp đáp án trong ảnh.
 
-### Ý 1.3 Nếu ưu đãi không tích lũy và không tham dự
+### Ý 1.3 Đổi sang ưu đãi không tích lũy và không tham dự
 
-Theo cách cô làm trong ảnh: không cộng lại ba năm cổ tức cũ đã bị bỏ qua, nhưng vẫn dành **một năm cổ tức hiện tại 27.000.000 đồng**. Khoản cổ tức này được hiểu là chưa nằm trong tổng nợ cho sẵn.
+Không cộng cổ tức ba năm cũ. Chỉ dành một năm cổ tức hiện tại.
 
-Phần quyền lợi ưu đãi = 300.000.000 + 27.000.000 = **327.000.000 đồng**.
+Tổng quyền lợi dành cho cổ đông ưu đãi = 10.000 × 30.000 + 10.000 × 30.000 × 9% = **327.000.000 đồng**.
+
+**Giải theo đúng số trong ảnh cô:** dòng này dùng nợ ngắn hạn **3.180 triệu đồng** và nợ dài hạn **250 triệu đồng**.
 
 ```math
-\text{Giá trị sổ sách một cổ phiếu thường}=\frac{23.300.000.000-300.000.000-27.000.000}{1.320.000}
+\text{Giá trị sổ sách một cổ phiếu thường}=\frac{28.980.000.000-3.180.000.000-250.000.000-327.000.000}{1.320.000}
 ```
 
-**Kết quả: 17.403,79 đồng/cổ phiếu.**
+**Kết quả: 19.108,33 đồng/cổ phiếu.**
 
-**Lưu ý đối chiếu ảnh:** dòng ý 3 trong ảnh có dấu hiệu ghi nợ dài hạn 250 triệu thay vì 2.500 triệu nên ra khoảng 19.108 đồng/cổ phiếu. Trang này giữ đúng nợ dài hạn **2.500 triệu đồng** của đề; vì vậy kết quả là **17.403,79 đồng/cổ phiếu**.
+Làm tròn đến đồng: **khoảng 19.108 đồng/cổ phiếu**, khớp đáp án trong ảnh.
+
+**Đối chiếu với đề gốc:** đề ghi nợ dài hạn 2.500 triệu đồng, còn phép tính ý 1.3 trong ảnh dùng 250 triệu đồng. Nếu giữ 2.500 triệu như đề gốc, kết quả sẽ là 17.403,79 đồng/cổ phiếu. Phần giải chính ở trên dùng 250 triệu để khớp ảnh đáp án bạn yêu cầu. Chưa có bằng chứng để kết luận cô chủ ý sửa dữ kiện hay dòng viết tay bị thiếu số 0.
+
+### Những điểm khác với bản web trước
+
+1. Ý 1.1 vẫn dùng 1.320.000 cổ phiếu, không cộng phát hành thêm; phần này không đổi so với bản web ngay trước lần sửa này.
+2. Ý 1.2 khôi phục đủ bốn năm cổ tức: 108 triệu thay vì 27 triệu; tổng quyền lợi ưu đãi là 408 triệu thay vì 327 triệu. Kết quả đổi từ 17.403,79 thành 17.342,42 đồng/cổ phiếu.
+3. Ý 1.3 giữ phần quyền lợi ưu đãi 327 triệu, nhưng phép tính theo ảnh dùng nợ dài hạn 250 triệu thay vì 2.500 triệu. Kết quả theo ảnh là 19.108,33 đồng/cổ phiếu.
+4. Hai loại ưu đãi xử lý cổ tức cũ khác nhau: tích lũy cộng ba năm cũ và năm nay; không tích lũy chỉ tính năm nay. Không bỏ chung toàn bộ nợ cổ tức cũ cho cả hai trường hợp.
+
 
 
 ## Bài 2
