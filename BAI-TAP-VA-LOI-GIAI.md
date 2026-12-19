@@ -74,23 +74,21 @@ Không cộng cổ tức ba năm cũ. Chỉ dành một năm cổ tức hiện t
 
 Tổng quyền lợi dành cho cổ đông ưu đãi = 10.000 × 30.000 + 10.000 × 30.000 × 9% = **327.000.000 đồng**.
 
-**Giải theo đúng số trong ảnh cô:** dòng này dùng nợ ngắn hạn **3.180 triệu đồng** và nợ dài hạn **250 triệu đồng**.
+Nợ dài hạn theo đề là **2.500.000.000 đồng**. Bạn đã xác nhận số 250 triệu trong ảnh cô là lỗi ghi nhầm.
 
 ```math
-\text{Giá trị sổ sách một cổ phiếu thường}=\frac{28.980.000.000-3.180.000.000-250.000.000-327.000.000}{1.320.000}
+\text{Giá trị sổ sách một cổ phiếu thường}=\frac{28.980.000.000-3.180.000.000-2.500.000.000-327.000.000}{1.320.000}
 ```
 
-**Kết quả: 19.108,33 đồng/cổ phiếu.**
+**Kết quả: 17.403,79 đồng/cổ phiếu.**
 
-Làm tròn đến đồng: **khoảng 19.108 đồng/cổ phiếu**, khớp đáp án trong ảnh.
-
-**Đối chiếu với đề gốc:** đề ghi nợ dài hạn 2.500 triệu đồng, còn phép tính ý 1.3 trong ảnh dùng 250 triệu đồng. Nếu giữ 2.500 triệu như đề gốc, kết quả sẽ là 17.403,79 đồng/cổ phiếu. Phần giải chính ở trên dùng 250 triệu để khớp ảnh đáp án bạn yêu cầu. Chưa có bằng chứng để kết luận cô chủ ý sửa dữ kiện hay dòng viết tay bị thiếu số 0.
+Làm tròn đến đồng: **17.404 đồng/cổ phiếu**. Con số 19.108 trong ảnh xuất phát từ chỗ viết nhầm nợ dài hạn thành 250 triệu đồng.
 
 ### Những điểm khác với bản web trước
 
 1. Ý 1.1 vẫn dùng 1.320.000 cổ phiếu, không cộng phát hành thêm; phần này không đổi so với bản web ngay trước lần sửa này.
 2. Ý 1.2 khôi phục đủ bốn năm cổ tức: 108 triệu thay vì 27 triệu; tổng quyền lợi ưu đãi là 408 triệu thay vì 327 triệu. Kết quả đổi từ 17.403,79 thành 17.342,42 đồng/cổ phiếu.
-3. Ý 1.3 giữ phần quyền lợi ưu đãi 327 triệu, nhưng phép tính theo ảnh dùng nợ dài hạn 250 triệu thay vì 2.500 triệu. Kết quả theo ảnh là 19.108,33 đồng/cổ phiếu.
+3. Ý 1.3 giữ phần quyền lợi ưu đãi 327 triệu và dùng nợ dài hạn 2.500 triệu theo đề. Kết quả đúng theo dữ kiện đề là 17.403,79 đồng/cổ phiếu.
 4. Hai loại ưu đãi xử lý cổ tức cũ khác nhau: tích lũy cộng ba năm cũ và năm nay; không tích lũy chỉ tính năm nay. Không bỏ chung toàn bộ nợ cổ tức cũ cho cả hai trường hợp.
 
 
