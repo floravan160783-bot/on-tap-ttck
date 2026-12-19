@@ -44,7 +44,9 @@ Nếu cổ phiếu ưu đãi là loại không tích lũy và không tham dự. 
 
 ### Ý 1.1 Số cổ phiếu thường đang lưu hành
 
-Số cổ phiếu thường đang lưu hành = 1.320.000 + 130.000 = **1.450.000 cổ phiếu**.
+Theo lời cô dặn, bỏ qua dữ kiện phát hành thêm 130.000 cổ phiếu.
+
+Số cổ phiếu thường dùng tính giá trị sổ sách là **1.320.000 cổ phiếu**.
 
 Không dùng 1.500.000 vì đó là số được phép phát hành.
 
@@ -63,34 +65,26 @@ Tính cả ba năm trước và năm N còn chưa trả: có **4 năm**. Giả �
 Cổ tức ưu đãi còn thiếu = 27.000.000 × 4 = **108.000.000 đồng**.
 
 ```math
-\text{Giá trị sổ sách một cổ phiếu thường}=\frac{23.300.000.000-300.000.000-108.000.000}{1.450.000}
+\text{Giá trị sổ sách một cổ phiếu thường}=\frac{23.300.000.000-300.000.000-108.000.000}{1.320.000}
 ```
 
-**Kết quả: 15.787,59 đồng/cổ phiếu.**
+**Kết quả: 17.342,42 đồng/cổ phiếu.**
 
-Nếu giảng viên chỉ tính ba năm cũ, chưa phân bổ năm N, cổ tức còn thiếu là 81.000.000 đồng và kết quả là **15.806,21 đồng/cổ phiếu**.
+Phần quyền lợi ưu đãi gồm vốn 300.000.000 đồng và cổ tức còn thiếu 108.000.000 đồng, tổng cộng **408.000.000 đồng**, khớp cách tính trong ảnh lời giải của cô.
 
 ### Ý 1.3 Nếu ưu đãi không tích lũy và không tham dự
 
-Không cộng lại ba năm cổ tức cũ đã bị bỏ qua.
+Theo cách cô làm trong ảnh: không cộng lại ba năm cổ tức cũ đã bị bỏ qua, nhưng vẫn dành **một năm cổ tức hiện tại 27.000.000 đồng**. Khoản cổ tức này được hiểu là chưa nằm trong tổng nợ cho sẵn.
 
-**Nếu không còn cổ tức năm N cần phân bổ thêm:**
-
-```math
-\text{Giá trị sổ sách một cổ phiếu thường}=\frac{23.300.000.000-300.000.000}{1.450.000}
-```
-
-**Kết quả: 15.862,07 đồng/cổ phiếu.**
-
-**Nếu lớp quy ước vẫn dành một năm cổ tức hiện tại 27.000.000 đồng**, khoản này chưa nằm trong nợ đã cho:
+Phần quyền lợi ưu đãi = 300.000.000 + 27.000.000 = **327.000.000 đồng**.
 
 ```math
-\text{Giá trị sổ sách một cổ phiếu thường}=\frac{23.300.000.000-300.000.000-27.000.000}{1.450.000}
+\text{Giá trị sổ sách một cổ phiếu thường}=\frac{23.300.000.000-300.000.000-27.000.000}{1.320.000}
 ```
 
-**Kết quả: 15.843,45 đồng/cổ phiếu.**
+**Kết quả: 17.403,79 đồng/cổ phiếu.**
 
-Đề chỉ nói chưa chi trả, chưa nói đầy đủ trạng thái công bố cổ tức năm N. Hai kết quả tương ứng hai điều kiện khác nhau.
+**Lưu ý đối chiếu ảnh:** dòng ý 3 trong ảnh có dấu hiệu ghi nợ dài hạn 250 triệu thay vì 2.500 triệu nên ra khoảng 19.108 đồng/cổ phiếu. Trang này giữ đúng nợ dài hạn **2.500 triệu đồng** của đề; vì vậy kết quả là **17.403,79 đồng/cổ phiếu**.
 
 
 ## Bài 2
@@ -123,7 +117,9 @@ Tính giá trị sổ sách 1 CP thường của công ty X tại thời điểm
 
 ### Ý 2.1 Số cổ phiếu thường đang lưu hành
 
-Số cổ phiếu thường đang lưu hành = 400.000 + 50.000 = **450.000 cổ phiếu**.
+Theo lời cô dặn, bỏ qua dữ kiện phát hành thêm 50.000 cổ phiếu.
+
+Số cổ phiếu thường dùng tính giá trị sổ sách là **400.000 cổ phiếu**.
 
 Không lấy 500.000 vì đó là số được phép phát hành. Không tính bình quân theo tháng vì đề hỏi tại ngày 31/12/N.
 
@@ -138,20 +134,12 @@ Cổ tức ưu đãi một năm = 1.200.000.000 × 12% = **144.000.000 đồng**
 **Giả định cổ tức năm N chưa trả, còn phải phân bổ và chưa nằm trong tổng nợ đã cho:**
 
 ```math
-\text{Giá trị sổ sách một cổ phiếu thường}=\frac{12.100.000.000-1.200.000.000-144.000.000}{450.000}
+\text{Giá trị sổ sách một cổ phiếu thường}=\frac{12.100.000.000-1.200.000.000-144.000.000}{400.000}
 ```
 
-**Kết quả: 23.902,22 đồng/cổ phiếu.**
+**Kết quả: 26.890,00 đồng/cổ phiếu.**
 
-**Nếu không còn cổ tức ưu đãi cần phân bổ thêm:**
-
-```math
-\text{Giá trị sổ sách một cổ phiếu thường}=\frac{12.100.000.000-1.200.000.000}{450.000}
-```
-
-**Kết quả: 24.222,22 đồng/cổ phiếu.**
-
-Đề không nói rõ đã trả cổ tức năm N hay chưa nên cần giữ giả định khi ghi đáp số. Không tự thêm các năm nợ cổ tức cũ vì đề không cho.
+Phần quyền lợi ưu đãi = 1.200.000.000 + 144.000.000 = **1.344.000.000 đồng**. Cách tính và kết quả **26.890 đồng/cổ phiếu** khớp Bài 2 trong ảnh lời giải cô. Không tự thêm các năm nợ cổ tức cũ vì đề không cho.
 
 
 ## Bài 3
