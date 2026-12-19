@@ -69,23 +69,33 @@ Trong lời giải bên dưới, khi trừ cổ tức ưu đãi khỏi vốn ch�
 
 ### 3.2 Số cổ phiếu thường đang lưu hành
 
-$$N_T = N_{\text{đã phát hành ban đầu}} + N_{\text{phát hành thêm}} - N_{\text{mua lại bị loại khỏi lưu hành}}$$
+```math
+N_T = N_{\text{đã phát hành ban đầu}} + N_{\text{phát hành thêm}} - N_{\text{mua lại bị loại khỏi lưu hành}}
+```
 
 Nếu số “đã phát hành” mà đề cho đã là số cuối kỳ gồm cả phát hành thêm thì không cộng thêm một lần nữa. Với ba bài này, cách trình bày đề cho thấy số ban đầu và số phát hành thêm được nêu riêng.
 
 ### 3.3 Tổng nợ và vốn chủ sở hữu
 
-$$L = L_{\text{ngắn hạn}} + L_{\text{dài hạn}}$$
+```math
+L = L_{\text{ngắn hạn}} + L_{\text{dài hạn}}
+```
 
-$$E = A - L$$
+```math
+E = A - L
+```
 
 Nếu đề đã cho tổng nợ phải trả thì dùng trực tiếp, không tự tìm thêm khoản nợ khác.
 
 ### 3.4 Vốn ưu đãi và cổ tức ưu đãi mỗi năm
 
-$$V_U = N_U \times M_U$$
+```math
+V_U = N_U \times M_U
+```
 
-$$C_U = N_U \times M_U \times d_U = V_U \times d_U$$
+```math
+C_U = N_U \times M_U \times d_U = V_U \times d_U
+```
 
 **Lưu ý:** 9% = 0,09 và 12% = 0,12. Không thế số 9 hoặc 12 vào vị trí tỷ lệ thập phân.
 
@@ -93,7 +103,9 @@ $$C_U = N_U \times M_U \times d_U = V_U \times d_U$$
 
 Nếu các năm có cùng số cổ phiếu, mệnh giá, tỷ lệ và đều thiếu cả năm:
 
-$$C = C_U \times k$$
+```math
+C = C_U \times k
+```
 
 Trong đó $k$ là số năm cổ tức còn phải phân bổ. Nếu năm trước chỉ thiếu một phần, cộng đúng phần thiếu ấy. Ví dụ thiếu nửa năm trước và cả năm nay thì $k = 0,5 + 1 = 1,5$, không phải 2.
 
@@ -101,19 +113,27 @@ Không dùng công thức cộng các năm cũ này cho phần cổ tức không
 
 ### 3.6 Công thức tổng quát cho cổ phiếu thường
 
-$$\boxed{BV_T = \frac{A-L-V_U-C-X}{N_T}}$$
+```math
+\boxed{BV_T = \frac{A-L-V_U-C-X}{N_T}}
+```
 
 Với **không tham dự**, lấy $X=0$:
 
-$$\boxed{BV_T = \frac{A-L-V_U-C}{N_T}}$$
+```math
+\boxed{BV_T = \frac{A-L-V_U-C}{N_T}}
+```
 
 Nếu không có cổ tức ưu đãi còn phải phân bổ thêm, $C=0$:
 
-$$\boxed{BV_T = \frac{A-L-V_U}{N_T}}$$
+```math
+\boxed{BV_T = \frac{A-L-V_U}{N_T}}
+```
 
 Nếu không có cổ phiếu ưu đãi, công thức rút gọn là:
 
-$$BV_T = \frac{A-L}{N_T}$$
+```math
+BV_T = \frac{A-L}{N_T}
+```
 
 Các công thức trên dùng mô hình bài tập với phần vốn ưu tiên bằng mệnh giá. Nếu đề cho giá trị thanh toán ưu tiên khác mệnh giá, phải dùng đúng điều khoản được cho.
 
@@ -152,7 +172,9 @@ Các công thức trên dùng mô hình bài tập với phần vốn ưu tiên 
 
 Không có dữ kiện mua lại cổ phiếu nên:
 
-$$N_T = 1.320.000 + 130.000 = \boxed{1.450.000\text{ CP}}$$
+```math
+N_T = 1.320.000 + 130.000 = \boxed{1.450.000\text{ CP}}
+```
 
 **Vì sao không lấy 1.500.000?** Đó là số được phép, trong khi công ty mới thực tế phát hành tổng cộng 1.450.000.
 
@@ -160,29 +182,43 @@ $$N_T = 1.320.000 + 130.000 = \boxed{1.450.000\text{ CP}}$$
 
 Tổng nợ:
 
-$$L = 3.180.000.000 + 2.500.000.000 = 5.680.000.000$$
+```math
+L = 3.180.000.000 + 2.500.000.000 = 5.680.000.000
+```
 
 Vốn chủ sở hữu:
 
-$$E = 28.980.000.000 - 5.680.000.000 = 23.300.000.000$$
+```math
+E = 28.980.000.000 - 5.680.000.000 = 23.300.000.000
+```
 
 Vốn ưu đãi:
 
-$$V_U = 30.000 \times 10.000 = 300.000.000$$
+```math
+V_U = 30.000 \times 10.000 = 300.000.000
+```
 
 Cổ tức ưu đãi một năm:
 
-$$C_U = 300.000.000 \times 9\% = 27.000.000$$
+```math
+C_U = 300.000.000 \times 9\% = 27.000.000
+```
 
 Lời giải chính tính cả quyền cổ tức cố định của năm N chưa trả, ngoài ba năm cũ. Giả định các khoản này chưa nằm trong tổng nợ đã cho:
 
-$$k=3+1=4 \qquad C=27.000.000\times4=108.000.000$$
+```math
+k=3+1=4 \qquad C=27.000.000\times4=108.000.000
+```
 
 Do không tham dự nên $X=0$. Khi đó:
 
-$$BV_T = \frac{23.300.000.000-300.000.000-108.000.000}{1.450.000}$$
+```math
+BV_T = \frac{23.300.000.000-300.000.000-108.000.000}{1.450.000}
+```
 
-$$\boxed{BV_T \approx 15.787,59\text{ đồng/CP}}$$
+```math
+\boxed{BV_T \approx 15.787,59\text{ đồng/CP}}
+```
 
 **Nếu lớp chỉ phân bổ ba năm cũ, chưa tính năm N:** $C=81.000.000$ và BV = **15.806,21 đồng/CP**. Sự khác biệt nằm ở việc có tính năm hiện tại, không nằm ở cách cộng hay chia.
 
@@ -192,11 +228,15 @@ Không cộng lại ba năm cổ tức cũ đã bị bỏ qua. Các dữ kiện 
 
 **Trường hợp năm N chưa công bố cổ tức phải trả, không còn cổ tức ưu đãi cần phân bổ thêm:** lấy $C=0$.
 
-$$BV_T = \frac{23.300.000.000-300.000.000}{1.450.000} = \boxed{15.862,07\text{ đồng/CP}}$$
+```math
+BV_T = \frac{23.300.000.000-300.000.000}{1.450.000} = \boxed{15.862,07\text{ đồng/CP}}
+```
 
 **Nếu quy ước lớp vẫn phân bổ một năm cổ tức hiện tại 27 triệu đồng**, khoản này chưa nằm trong nợ đã cho:
 
-$$BV_T = \frac{23.300.000.000-300.000.000-27.000.000}{1.450.000} = \boxed{15.843,45\text{ đồng/CP}}$$
+```math
+BV_T = \frac{23.300.000.000-300.000.000-27.000.000}{1.450.000} = \boxed{15.843,45\text{ đồng/CP}}
+```
 
 Đề chỉ nói “chưa thực hiện chi trả”, chưa nói đầy đủ trạng thái công bố cổ tức hiện tại. Vì vậy cần giữ rõ điều kiện khi ghi đáp số, không coi hai trường hợp là cùng một giả định.
 
@@ -222,7 +262,9 @@ $$BV_T = \frac{23.300.000.000-300.000.000-27.000.000}{1.450.000} = \boxed{15.843
 
 ### 6.2 Ý 1 Số cổ phiếu thường đang lưu hành
 
-$$N_T = 400.000+50.000 = \boxed{450.000\text{ CP}}$$
+```math
+N_T = 400.000+50.000 = \boxed{450.000\text{ CP}}
+```
 
 Tháng 2 không làm bạn phải chia bình quân số cổ phiếu vì câu hỏi là số đang lưu hành ngày 31/12/N.
 
@@ -230,25 +272,37 @@ Tháng 2 không làm bạn phải chia bình quân số cổ phiếu vì câu h�
 
 Vốn chủ sở hữu:
 
-$$E = (23.150-11.050)\times1.000.000 = 12.100.000.000$$
+```math
+E = (23.150-11.050)\times1.000.000 = 12.100.000.000
+```
 
 Vốn ưu đãi:
 
-$$V_U=120.000\times10.000=1.200.000.000$$
+```math
+V_U=120.000\times10.000=1.200.000.000
+```
 
 Cổ tức ưu đãi một năm:
 
-$$C_U=1.200.000.000\times12\%=144.000.000$$
+```math
+C_U=1.200.000.000\times12\%=144.000.000
+```
 
 **Giải theo giả định cổ tức năm N chưa thanh toán và chưa nằm trong nợ đã cho:** $C=144.000.000$, $X=0$.
 
-$$BV_T = \frac{12.100.000.000-1.200.000.000-144.000.000}{450.000}$$
+```math
+BV_T = \frac{12.100.000.000-1.200.000.000-144.000.000}{450.000}
+```
 
-$$\boxed{BV_T \approx 23.902,22\text{ đồng/CP}}$$
+```math
+\boxed{BV_T \approx 23.902,22\text{ đồng/CP}}
+```
 
 **Nếu cổ tức năm N đã trả hoặc không còn khoản phải phân bổ thêm** thì dùng $C=0$:
 
-$$BV_T = \frac{12.100.000.000-1.200.000.000}{450.000} = \boxed{24.222,22\text{ đồng/CP}}$$
+```math
+BV_T = \frac{12.100.000.000-1.200.000.000}{450.000} = \boxed{24.222,22\text{ đồng/CP}}
+```
 
 Không tự thêm nợ cổ tức năm N−1 hay N−2; đề không cho các năm ấy.
 
@@ -275,13 +329,21 @@ Không tự thêm nợ cổ tức năm N−1 hay N−2; đề không cho các n�
 
 Không cho phát hành thêm hoặc mua lại nên:
 
-$$N_T=200.000\text{ CP}$$
+```math
+N_T=200.000\text{ CP}
+```
 
-$$E=(15.482-11.462)\times1.000.000=4.020.000.000$$
+```math
+E=(15.482-11.462)\times1.000.000=4.020.000.000
+```
 
-$$V_U=30.000\times10.000=300.000.000$$
+```math
+V_U=30.000\times10.000=300.000.000
+```
 
-$$C_U=300.000.000\times12\%=36.000.000$$
+```math
+C_U=300.000.000\times12\%=36.000.000
+```
 
 ### 7.3 Ý 1 Không tích lũy và không tham dự
 
@@ -289,11 +351,15 @@ Do không tích lũy, không cộng lại phần cổ tức năm N−1 đã bị
 
 **Nếu năm N chưa phát sinh cổ tức ưu đãi phải phân bổ thêm:** $C=0$, $X=0$.
 
-$$BV_T = \frac{4.020.000.000-300.000.000}{200.000} = \boxed{18.600\text{ đồng/CP}}$$
+```math
+BV_T = \frac{4.020.000.000-300.000.000}{200.000} = \boxed{18.600\text{ đồng/CP}}
+```
 
 **Nếu có 36 triệu cổ tức ưu đãi năm N còn phải phân bổ**, khoản này chưa nằm trong tổng nợ đã cho:
 
-$$BV_T = \frac{4.020.000.000-300.000.000-36.000.000}{200.000} = \boxed{18.420\text{ đồng/CP}}$$
+```math
+BV_T = \frac{4.020.000.000-300.000.000-36.000.000}{200.000} = \boxed{18.420\text{ đồng/CP}}
+```
 
 Vì vậy, con số 18.600 gắn với trường hợp không còn cổ tức hiện tại cần trừ thêm; 18.420 gắn với trường hợp phải dành thêm một năm cổ tức hiện tại.
 
@@ -303,17 +369,23 @@ Lúc này cổ tức năm N−1 không còn bị bỏ qua như ở ý trước. 
 
 Gọi $C_N$ là phần cổ tức cố định năm N còn phải phân bổ; gọi $X$ là phần tham dự thêm còn phải phân bổ cho ưu đãi. Khi đó:
 
-$$\boxed{BV_T=\frac{4.020.000.000-300.000.000-36.000.000-C_N-X}{200.000}}$$
+```math
+\boxed{BV_T=\frac{4.020.000.000-300.000.000-36.000.000-C_N-X}{200.000}}
+```
 
 Đây là công thức trả lời theo những gì đã biết và còn thiếu của đề. Chưa có điều kiện tham dự và trạng thái cổ tức năm N nên chưa đủ căn cứ chốt một đáp số duy nhất.
 
 **Trường hợp minh họa 1:** cả năm N−1 và N đều chưa trả phần cố định; chưa phát sinh phần tham dự thêm. Khi đó $C_N=36.000.000$, $X=0$:
 
-$$BV_T=\frac{4.020.000.000-300.000.000-72.000.000}{200.000}=\boxed{18.240\text{ đồng/CP}}$$
+```math
+BV_T=\frac{4.020.000.000-300.000.000-72.000.000}{200.000}=\boxed{18.240\text{ đồng/CP}}
+```
 
 **Trường hợp minh họa 2:** chỉ còn cổ tức cố định năm N−1; không còn khoản năm N và chưa phát sinh phần tham dự thêm. Khi đó $C_N=0$, $X=0$:
 
-$$BV_T=\frac{4.020.000.000-300.000.000-36.000.000}{200.000}=\boxed{18.420\text{ đồng/CP}}$$
+```math
+BV_T=\frac{4.020.000.000-300.000.000-36.000.000}{200.000}=\boxed{18.420\text{ đồng/CP}}
+```
 
 Không tự coi chữ “tham dự” là được hưởng thêm 12% hoặc tự chia phần thặng dư theo tỷ lệ nào. Tỷ lệ 12% trong đề là cổ tức ưu đãi **cố định** mỗi năm, chưa phải điều kiện hưởng thêm.
 
@@ -351,17 +423,29 @@ Các đáp số có điều kiện không thay thế việc xác nhận quy ư�
 
 ## 10 Công thức ghi nhanh trước khi làm lại
 
-$$N_T=\text{đã phát hành ban đầu}+\text{phát hành thêm}-\text{mua lại bị loại khỏi lưu hành}$$
+```math
+N_T=\text{đã phát hành ban đầu}+\text{phát hành thêm}-\text{mua lại bị loại khỏi lưu hành}
+```
 
-$$E=A-L$$
+```math
+E=A-L
+```
 
-$$V_U=N_U\times M_U$$
+```math
+V_U=N_U\times M_U
+```
 
-$$C_U=V_U\times d_U$$
+```math
+C_U=V_U\times d_U
+```
 
-$$C=C_U\times\text{số năm còn phải phân bổ}\quad\text{nếu tích lũy và các năm có cùng mức}$$
+```math
+C=C_U\times\text{số năm còn phải phân bổ}\quad\text{nếu tích lũy và các năm có cùng mức}
+```
 
-$$\boxed{BV_T=\frac{E-V_U-C-X}{N_T}}$$
+```math
+\boxed{BV_T=\frac{E-V_U-C-X}{N_T}}
+```
 
 **Tự kiểm trước khi bấm máy:** mẫu số đúng số lưu hành chưa; phần cổ tức đúng loại và đúng năm chưa; đơn vị đã thống nhất chưa?
 
