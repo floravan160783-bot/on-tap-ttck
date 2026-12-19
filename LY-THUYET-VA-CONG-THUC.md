@@ -63,9 +63,9 @@ Ví dụ: 9% = 0,09; 12% = 0,12. Vốn ưu đãi 300.000.000 đồng với tỷ 
 
 Về khái niệm chung, cổ phiếu ưu đãi tích lũy cho phép cộng dồn cổ tức còn được hưởng nhưng chưa trả; cổ phiếu không tích lũy không cộng lại phần cổ tức cũ đã bị bỏ qua.
 
-**Quy ước riêng của cô cho bộ bài này:** bỏ qua nợ cổ tức ưu đãi các năm trước, kể cả khi đề ghi “tích lũy”. Chỉ tính cổ tức ưu đãi năm hiện tại còn phải phân bổ; không nhân với số năm nợ cũ.
+**Bài 1 theo ảnh đáp án chuẩn bạn xác nhận:** nếu ưu đãi tích lũy thì tính đủ ba năm còn thiếu và năm hiện tại, tổng cộng bốn năm. Khi đổi sang không tích lũy, không cộng ba năm cũ, chỉ tính một năm hiện tại. Không áp dụng câu “bỏ nợ cổ tức cũ” cho ý 1.2 của Bài 1 nữa.
 
-**Phân biệt hai loại nợ:** chỉ bỏ qua nợ cổ tức ưu đãi các năm trước theo hướng dẫn lớp. Nợ ngắn hạn và dài hạn của công ty vẫn được trừ khi tính vốn chủ sở hữu. Quy ước luyện bài này không thay thế khái niệm chung về cổ phiếu ưu đãi tích lũy.
+Nợ ngắn hạn và dài hạn vẫn được trừ. Riêng ảnh đáp án dùng nợ dài hạn 2.500 triệu ở ý 1.2 nhưng 250 triệu ở ý 1.3; phần bài tập ghi rõ chênh lệch này với đề gốc, không mặc định đó là thay đổi có chủ ý của cô.
 
 ## Tham dự và không tham dự
 
@@ -82,7 +82,7 @@ Về khái niệm chung, cổ phiếu ưu đãi tích lũy cho phép cộng dồ
 =\frac{\begin{gathered}
 \text{Tổng tài sản}-\text{Tổng nợ phải trả}\\
 -\text{Vốn cổ phiếu ưu đãi}\\
--\text{Cổ tức ưu đãi năm hiện tại còn phải phân bổ}\\
+-\text{Cổ tức ưu đãi còn phải phân bổ}\\
 -\text{Phần tham dự thêm còn phải phân bổ}
 \end{gathered}}{\text{Số cổ phiếu thường đang lưu hành}}
 ```
@@ -93,7 +93,7 @@ Về khái niệm chung, cổ phiếu ưu đãi tích lũy cho phép cộng dồ
 \text{Giá trị sổ sách một cổ phiếu thường}
 =\frac{\begin{gathered}
 \text{Vốn chủ sở hữu}-\text{Vốn cổ phiếu ưu đãi}\\
--\text{Cổ tức ưu đãi năm hiện tại còn phải phân bổ}
+-\text{Cổ tức ưu đãi còn phải phân bổ}
 \end{gathered}}{\text{Số cổ phiếu thường đang lưu hành}}
 ```
 
@@ -111,7 +111,7 @@ Kết quả có đơn vị **đồng/cổ phiếu**. Làm tròn đến hai chữ
 1. Đếm cổ phiếu thường thực tế đang lưu hành.
 2. Tính vốn chủ sở hữu.
 3. Tính vốn ưu đãi và cổ tức ưu đãi một năm.
-4. Bỏ qua nợ cổ tức cũ theo lời cô; xác định cổ tức năm hiện tại và điều kiện tham dự.
+4. Theo đúng loại ưu đãi và đáp án của từng bài; Bài 1 tích lũy tính bốn năm, không tích lũy tính một năm. Xác định phần tham dự nếu có.
 5. Thế số vào phân số, tính kết quả và ghi đơn vị.
 
 Không dùng số được phép phát hành làm mẫu số. Không nhân tỷ lệ cổ tức ưu đãi với tổng tài sản. Không cộng lại tiền phát hành thêm vào tài sản cuối kỳ đã cho.
