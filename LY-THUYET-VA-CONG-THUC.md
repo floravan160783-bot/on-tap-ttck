@@ -13,18 +13,15 @@ Giá trị sổ sách khác mệnh giá và khác giá mua bán trên thị trư
 
 ## Số cổ phiếu thường đang lưu hành
 
-“Được phép phát hành” là mức được phép, chưa chắc đã phát hành hết. “Đã phát hành” là số thực tế. Khi đề cho số ban đầu và số phát hành thêm riêng, cộng hai số ấy; trừ số mua lại bị loại khỏi lưu hành nếu có.
+**Quy ước ôn tập theo cô:** trong Dạng 1 của bộ đề này, bỏ qua dữ kiện phát hành thêm và dùng trực tiếp số cổ phiếu thường đã phát hành mà đề nêu. Đây là hướng dẫn riêng của lớp cho bộ bài này, không phải quy tắc chung để bỏ qua mọi đợt phát hành thêm trong thực tế.
+
+“Được phép phát hành” là mức được phép, chưa chắc đã phát hành hết; không dùng số đó làm mẫu số.
 
 ```math
-\begin{aligned}
-\text{Số cổ phiếu thường đang lưu hành}
-&=\text{Số đã phát hành ban đầu}\\
-&\quad+\text{Số phát hành thêm}\\
-&\quad-\text{Số mua lại bị loại khỏi lưu hành}
-\end{aligned}
+\text{Số cổ phiếu thường dùng trong bài}=\text{Số cổ phiếu thường đã phát hành theo đề}
 ```
 
-Với giá trị sổ sách tại ngày 31/12, dùng số cổ phiếu lưu hành tại ngày đó. Không tính bình quân theo số tháng.
+Áp dụng quy ước của cô: **Bài 1 dùng 1.320.000 cổ phiếu; Bài 2 dùng 400.000 cổ phiếu; Bài 3 dùng 200.000 cổ phiếu.** Không cộng 130.000 ở Bài 1 hoặc 50.000 ở Bài 2. Không tính bình quân theo số tháng.
 
 ## Tổng nợ và vốn chủ sở hữu
 
