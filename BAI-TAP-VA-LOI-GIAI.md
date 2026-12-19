@@ -60,17 +60,17 @@ Vốn cổ phiếu ưu đãi = 30.000 × 10.000 = **300.000.000 đồng**.
 
 Cổ tức ưu đãi một năm = 300.000.000 × 9% = **27.000.000 đồng**.
 
-Tính cả ba năm trước và năm N còn chưa trả: có **4 năm**. Giả định quyền cổ tức năm N được phân bổ và các khoản này chưa nằm trong tổng nợ đã cho.
+Theo lời cô dặn được bạn xác nhận, **bỏ qua nợ cổ tức ba năm trước**. Chỉ tính cổ tức ưu đãi năm N là **27.000.000 đồng**, giả định khoản này chưa nằm trong tổng nợ đã cho. Không nhân cổ tức một năm với 4.
 
-Cổ tức ưu đãi còn thiếu = 27.000.000 × 4 = **108.000.000 đồng**.
+Phần quyền lợi ưu đãi = 300.000.000 + 27.000.000 = **327.000.000 đồng**.
 
 ```math
-\text{Giá trị sổ sách một cổ phiếu thường}=\frac{23.300.000.000-300.000.000-108.000.000}{1.320.000}
+\text{Giá trị sổ sách một cổ phiếu thường}=\frac{23.300.000.000-300.000.000-27.000.000}{1.320.000}
 ```
 
-**Kết quả: 17.342,42 đồng/cổ phiếu.**
+**Kết quả: 17.403,79 đồng/cổ phiếu.**
 
-Phần quyền lợi ưu đãi gồm vốn 300.000.000 đồng và cổ tức còn thiếu 108.000.000 đồng, tổng cộng **408.000.000 đồng**, khớp cách tính trong ảnh lời giải của cô.
+Ảnh lời giải trước đó có cộng dồn bốn năm; trang này áp dụng lời dặn mới nhất do bạn xác nhận là bỏ qua nợ cổ tức cũ.
 
 ### Ý 1.3 Nếu ưu đãi không tích lũy và không tham dự
 
@@ -198,30 +198,31 @@ Do không tích lũy, không cộng lại cổ tức năm N−1 đã bị bỏ q
 
 ### Ý 3.2 Nếu ưu đãi tích lũy và tham dự
 
-Khi đổi sang tích lũy, cổ tức năm N−1 là **36.000.000 đồng** còn được cộng dồn. Giả định khoản này chưa nằm trong tổng nợ đã cho.
+Theo quy ước của cô, **bỏ qua nợ cổ tức năm N−1**, dù đề đổi sang ưu đãi tích lũy. Không trừ thêm cổ tức năm trước.
 
 Tuy nhiên, đề chưa cho trạng thái cổ tức năm N và chưa cho điều kiện hưởng phần tham dự thêm. Công thức theo các dữ kiện còn thiếu là:
 
 ```math
 \text{Giá trị sổ sách một cổ phiếu thường}
 =\frac{\begin{gathered}
-4.020.000.000-300.000.000-36.000.000\\
+4.020.000.000-300.000.000\\
 -\text{Cổ tức cố định năm N còn phải phân bổ}\\
 -\text{Phần tham dự thêm còn phải phân bổ}
 \end{gathered}}{200.000}
 ```
 
-**Minh họa khi cả năm N−1 và N đều chưa trả phần cố định, chưa phát sinh phần tham dự thêm:**
+**Minh họa khi còn cổ tức cố định năm N phải phân bổ và chưa phát sinh phần tham dự thêm:**
 
-Cổ tức cố định còn thiếu = 36.000.000 × 2 = **72.000.000 đồng**.
+Cổ tức cố định năm hiện tại = **36.000.000 đồng**. Không cộng nợ cổ tức năm trước.
 
 ```math
-\text{Giá trị sổ sách một cổ phiếu thường}=\frac{4.020.000.000-300.000.000-72.000.000}{200.000}
+\text{Giá trị sổ sách một cổ phiếu thường}=\frac{4.020.000.000-300.000.000-36.000.000}{200.000}
 ```
 
-**Kết quả: 18.240,00 đồng/cổ phiếu.**
+**Kết quả: 18.420,00 đồng/cổ phiếu.**
 
-**18.240,00 đồng/cổ phiếu là kết quả có điều kiện**, không phải đáp số duy nhất được xác định từ bản đề thiếu dữ kiện. Nếu chỉ còn cổ tức năm N−1 và không có phụ trội, kết quả là **18.420,00 đồng/cổ phiếu**. Không tự bịa tỷ lệ tham dự.
+**18.420,00 đồng/cổ phiếu là kết quả có điều kiện**: chỉ phân bổ cổ tức năm N và chưa có phụ trội tham dự. Nếu không còn cổ tức năm N cần phân bổ và không có phụ trội, kết quả là **18.600,00 đồng/cổ phiếu**. Đề chưa cho điều kiện tham dự nên chưa xác định một đáp số duy nhất; không tự đặt tỷ lệ hưởng thêm.
+
 
 
 [← Quay lại Lý thuyết và công thức](LY-THUYET-VA-CONG-THUC.md)
