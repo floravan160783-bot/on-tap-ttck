@@ -204,30 +204,23 @@ Do không tích lũy, không cộng lại cổ tức năm N−1 đã bị bỏ q
 
 ### Ý 3.2 Nếu ưu đãi tích lũy và tham dự
 
-Theo quy ước của cô, **bỏ qua nợ cổ tức năm N−1**, dù đề đổi sang ưu đãi tích lũy. Không trừ thêm cổ tức năm trước.
+Khi đổi sang **ưu đãi tích lũy**, phải cộng lại cổ tức năm N−1 chưa trả. Tính cả năm N là **hai năm cổ tức**, không còn dùng kết quả của ý 3.1.
 
-Tuy nhiên, đề chưa cho trạng thái cổ tức năm N và chưa cho điều kiện hưởng phần tham dự thêm. Công thức theo các dữ kiện còn thiếu là:
+Cổ tức ưu đãi một năm = 30.000 × 10.000 × 12% = **36.000.000 đồng**.
 
-```math
-\text{Giá trị sổ sách một cổ phiếu thường}
-=\frac{\begin{gathered}
-4.020.000.000-300.000.000\\
--\text{Cổ tức cố định năm N còn phải phân bổ}\\
--\text{Phần tham dự thêm còn phải phân bổ}
-\end{gathered}}{200.000}
-```
+Cổ tức ưu đãi của hai năm = 36.000.000 × 2 = **72.000.000 đồng**.
 
-**Minh họa khi còn cổ tức cố định năm N phải phân bổ và chưa phát sinh phần tham dự thêm:**
+Phần vốn và cổ tức cố định dành cho cổ đông ưu đãi = 300.000.000 + 72.000.000 = **372.000.000 đồng**.
 
-Cổ tức cố định năm hiện tại = **36.000.000 đồng**. Không cộng nợ cổ tức năm trước.
+Do đề chưa nêu cách tính phần **tham dự thêm**, trước hết tính giá trị sau khi trừ phần cố định:
 
 ```math
-\text{Giá trị sổ sách một cổ phiếu thường}=\frac{4.020.000.000-300.000.000-36.000.000}{200.000}
+\text{Giá trị sổ sách tạm tính một cổ phiếu thường}=\frac{4.020.000.000-300.000.000-72.000.000}{200.000}
 ```
 
-**Kết quả: 18.420,00 đồng/cổ phiếu.**
+**Kết quả: 18.240,00 đồng/cổ phiếu.**
 
-**18.420,00 đồng/cổ phiếu là kết quả có điều kiện**: chỉ phân bổ cổ tức năm N và chưa có phụ trội tham dự. Nếu không còn cổ tức năm N cần phân bổ và không có phụ trội, kết quả là **18.600,00 đồng/cổ phiếu**. Đề chưa cho điều kiện tham dự nên chưa xác định một đáp số duy nhất; không tự đặt tỷ lệ hưởng thêm.
+**18.240 đồng/cổ phiếu là mức tạm tính trước phần tham dự thêm.** Nếu cổ đông ưu đãi còn được chia thêm, phải trừ phần đó khỏi tử số rồi mới chia cho 200.000 cổ phiếu thường. Đề chưa cho điều kiện chia thêm nên chưa thể chốt giá trị sổ sách cuối cùng của ý 3.2.
 
 
 
