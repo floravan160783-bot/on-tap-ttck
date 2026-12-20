@@ -65,7 +65,7 @@ Về khái niệm chung, cổ phiếu ưu đãi tích lũy cho phép cộng dồ
 
 **Bài 1 theo ảnh đáp án chuẩn bạn xác nhận:** nếu ưu đãi tích lũy thì tính đủ ba năm còn thiếu và năm hiện tại, tổng cộng bốn năm. Khi đổi sang không tích lũy, không cộng ba năm cũ, chỉ tính một năm hiện tại. Không áp dụng câu “bỏ nợ cổ tức cũ” cho ý 1.2 của Bài 1 nữa.
 
-**Bài 3:** khi đổi sang ưu đãi tích lũy ở ý 3.2, cộng cổ tức chưa trả của năm N−1 và cổ tức năm N: hai năm, mỗi năm 36.000.000 đồng. Nếu có quyền tham dự thêm, còn phải phân bổ phần đó theo điều kiện cụ thể của đề hoặc lời cô.
+**Bài 3 theo ảnh cô:** ý 3.1 dành 336 triệu đồng cho cổ phiếu ưu đãi; ý 3.2 tính hai năm cổ tức, dành 372 triệu đồng. Ảnh cô không tính thêm khoản tham dự nào khác.
 
 Nợ ngắn hạn và dài hạn vẫn được trừ. Dùng nợ dài hạn 2.500 triệu đồng đúng như đề ở cả hai ý. Bạn đã xác nhận số 250 triệu trong ảnh lời giải là cô ghi nhầm.
 
